@@ -16,6 +16,7 @@ data:extend({
         name = "atan-null",
         order = "zzz",
         stack_size = 1,
+        flags = { "always-show" },
         icon = icon,
         subgroup = "raw-resource",
         weight = 10 * tons,

@@ -1,10 +1,10 @@
 {
     "name": "atan-null",
-    "version": "2.0.2",
+    "version": "2.0.3",
     "title": "Null Item",
     "author": "atanvarno",
     "description": "Adds a null item. For use with splitter filters, etc.",
-    "factorio_version": "2.0",
+    "factorio_version": "2.1",
     "dependencies": [
         "base"
     ]
